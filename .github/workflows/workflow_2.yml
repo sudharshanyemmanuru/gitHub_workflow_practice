@@ -1,0 +1,9 @@
+name: Listening to Issue Event
+on: issues
+
+jobs:
+    issues_job:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Logging github context event
+              run: ech "${{github}}"
