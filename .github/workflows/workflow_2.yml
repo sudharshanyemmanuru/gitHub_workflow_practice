@@ -6,4 +6,4 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Logging github context event
-              run: ech "${{github}}"
+              run: ech "${{toJson(github.event)}}"

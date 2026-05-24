@@ -1,0 +1,10 @@
+name: Activity Types Demo for PR
+on:
+    pull_request:
+        types: opened
+jobs:
+    prTest:
+        runs-on: ubuntu-latest
+        steps:
+            - name: print
+              run: echo "PR opened"
